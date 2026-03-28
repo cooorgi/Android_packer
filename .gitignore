@@ -1,0 +1,36 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Kotlin / Java compiled output
+**/*.class
+**/*.jar
+**/*.aar
+
+# NDK build output
+**/*.so
+**/*.o
+
+# Security: never commit real keys
+config/protection/**/*.keystore
+config/protection/**/*.jks
+config/protection/**/*key*.bin
+**/.env
+**/.env.local
+
+# Reports & logs
+build/reports/
+**/*.log
+
+# OS
+Thumbs.db
+.DS_Store

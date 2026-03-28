@@ -1,0 +1,16 @@
+# Core class extraction rules for DexExtractionEngine (T19)
+#
+# Syntax:
+#   Exact FQN:        com.example.core.LicenseValidator
+#   Package prefix:   com.example.core.          (trailing dot)
+#   Glob wildcard:    com.example.core.**         (** = any suffix)
+#
+# Lines starting with '#' or blank lines are ignored.
+
+# --- Glob wildcards (recommended for packages) ---
+com.example.myapp.core.**
+com.example.myapp.license.**
+com.example.myapp.crypto.**
+
+# --- Exact class names ---
+com.example.myapp.BuildConfig
